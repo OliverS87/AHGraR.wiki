@@ -69,3 +69,10 @@ Enter the IP address of the computer hosting the web service. If the website is 
 ![AHGraR searchbar](https://github.com/OliverS87/AHGraR/blob/master/Figures/Searchbar.png)  
 The first drop down menu lists all projects hosted on the server. Only one project can be selected at a time. The project data can then be searched for keywords. The names will be matched against gene and protein names and gene descriptions. The database can also be searched by entering a gene or protein sequence, returning all genes or proteins matching the query with an E-value above the cutoff. Search can be restricted onto  one genome assembly by selection in the middle drop down menu. Search can be further narrowed by selecting only one contig of that assembly.   
 The search results will be displayed in a separate panel below the search bar:  
+![AHGraR graph panel](https://github.com/OliverS87/AHGraR/blob/master/Figures/Vis%20and%20Legend.png)
+Each oval represents one gene, each rhombus is a protein. The border of both are color-coded, with each color representing one assembly (legend at the bottom of the panel). Edges between the nodes are either: 
+* Representing gene neighborhood (5' and 3' neighbor)
+* Homology between genes or proteins
+* A coding relation, each protein is coded by a gene  
+A short tooltip is shown when hovering above a gene or protein node. A group of homolog genes or proteins can be broken down into smaller groups. Vice versa, two groups of homolog proteins can be combined into a super-group. The "sensitivity" of homolog group formation can be switched via the dropdown menu. Depending on the setting, AHGraR tends to create larger or smaller groups of homologs.  
+Nodes can be moved around freely on the visualization panel. It is also possible to hide all nodes and edges belonging to a specific assembly by toggling the legend buttons at the bottom.
