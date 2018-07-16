@@ -59,3 +59,4 @@ Save the file and remember its path.
 ## Start AHGraR admin
 `python 3 AHGraR_admin.py`.
 
+![AHGraR Admin main menu](https://github.com/OliverS87/AHGraR/blob/master/Figures/admin_main.png)
