@@ -6,6 +6,10 @@ AHGraR was designed in a server/client structure but can also be run as a standa
 * The server module (AHGraR-Server): Reads assembly data and calculates homology and synteny
 * The admin module (AHGraR-Admin): Create and manage tasks on the server
 * The web visualization (AHGraR-Web): Graph representation of homology data, contig structures and gene synteny
+
+
+
+
 The modules communicate via ports, either on the same PC or in a network:
 
 
@@ -73,6 +77,8 @@ The search results will be displayed in a separate panel below the search bar:
 Each oval represents one gene, each rhombus is a protein. The border of both are color-coded, with each color representing one assembly (legend at the bottom of the panel). Edges between the nodes are either: 
 * Representing gene neighborhood (5' and 3' neighbor)
 * Homology between genes or proteins
-* A coding relation, each protein is coded by a gene  
+* A coding relation, each protein is coded by a gene
+
+
 A short tooltip is shown when hovering above a gene or protein node. A group of homolog genes or proteins can be broken down into smaller groups. Vice versa, two groups of homolog proteins can be combined into a super-group. The "sensitivity" of homolog group formation can be switched via the dropdown menu. Depending on the setting, AHGraR tends to create larger or smaller groups of homologs.  
 Nodes can be moved around freely on the visualization panel. It is also possible to hide all nodes and edges belonging to a specific assembly by toggling the legend buttons at the bottom.
