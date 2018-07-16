@@ -34,3 +34,6 @@ Please ensure that local ports are not blocked by other processes. If AHGraR is 
 The final value, cpu_cores, sets the number of cpu cures that can be used on the server PC. 
 
 Once you are finished editing the config file, locate a copy in each of the three folders AHGraR_admin, AHGraR_Gateway and AHGraR_Server. 
+
+## Webserver configuration
+http-port. By default, the webservice is hosted on port 80. If you want to change this, replace the 80 in AHGraR_knet_web/start_server.sh 
