@@ -57,6 +57,9 @@ E.coli,857C,annotation,/full/path/to/GCF_000183345.1_ASM18334v1_genomic.gff
 Save the file and remember its path.
 
 ## Start AHGraR admin
+Ensure that the server module is running. Then start the admin tool:  
 `python 3 AHGraR_admin.py`.
 
 ![AHGraR Admin main menu](https://github.com/OliverS87/AHGraR/blob/master/Figures/admin_main.png)
+
+First, press two to create a new project. Then, back in the main menu press three to get into the file menu. Select your project and then select batch import. Enter the full path to the CSV file created above.
