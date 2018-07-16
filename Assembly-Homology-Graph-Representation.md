@@ -20,10 +20,10 @@ The modules communicate via ports, either on the same PC or in a network:
 AHGraR was developed and tested on a Linux environment but should also run on other systems.
 ## Third-party software
 AHGraR requires Python >= 3.5.1 and the following Python modules:
-* [https://pypi.python.org/pypi/neo4j-driver neo4j-driver] >= 1.0.2
-* [https://docs.python.org/3.5/library/socketserver.html socketserver]
-* [https://pythonhosted.org/gffutils/installation.html gffutils]
-Ensure that Python is installed on all computers hosting a module of AhGraR.
+* [neo4j-driver](https://pypi.python.org/pypi/neo4j-driver) >= 1.0.2
+* [socketserver](https://docs.python.org/3.5/library/socketserver.html)
+* [gffutils](https://pythonhosted.org/gffutils/installation.html)
+Ensure that Python is installed on all computers hosting a module of AHGraR.
 Additionally, AHGraR requires MCL, Neo4j and Blast+ to be installed on the computer that hosts the server module.
 The MCL sources can be downloaded [https://micans.org/mcl/src/mcl-latest.tar.gz here]. Follow the compile instructions. The install target prefix can be changed.  Blast+ can be downloaded [ftp://ftp.ncbi.nlm.nih.gov/blast/executables/blast+/LATEST/ here]. Unpack the file. The Neo4j community edition can be downloaded [https://neo4j.com/download/community-edition/ here]. Unpack the file.
 
