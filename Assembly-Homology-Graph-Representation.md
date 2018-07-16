@@ -42,3 +42,17 @@ http-port. By default, the webservice is hosted on port 80. If you want to chang
 # Start-Up
 Both the admin and the web module require the server module to be up and running. The server is started with this command:
 `python3 AHGraR_Server.py`. The web module has a front- and a back-end. The back-end is started with this command: `python3 AHGraR_WebSocket.py` inside the AHGraR_Gateway folder. To start the front-end, switch into the AHGraR_knet_web folder. On Linux systems, the Bash script start_server.sh can be used to start hosting the web page. The universal command for this is `python3 -m http.server 80`. 
+
+# Create the first project
+## Preparation
+Download genome data. For example, start with some E.coli data. Download the genome file and the GFF file for [IAI39](https://www.ncbi.nlm.nih.gov/genome/167?genome_assembly_id=299447), [K12](https://www.ncbi.nlm.nih.gov/genome/167?genome_assembly_id=161521) and [857C](https://www.ncbi.nlm.nih.gov/genome/167?genome_assembly_id=161524) from the NCBI ftp server. Unzip all files. Next, create a csv file listing the paths to all data files. The column format is:   `Species-name, subspecies-name,genome|annotation,full path to fasta or GFF file`. Example:
+
+E.coli,IAI39,genome,/full/path/to/GCF_000026345.1_ASM2634v1_genomic.fna  
+E.coli,IAI39,annotation,/full/path/to/GCF_000026345.1_ASM2634v1_genomic.gff  
+E.coli,K12,genome,/full/path/to/GCF_000005845.2_ASM584v2_genomic.fna  
+E.coli,K12,annotation,/full/path/to/GCF_000005845.2_ASM584v2_genomic.gff  
+E.coli,857C,genome,/full/path/to/GCF_000183345.1_ASM18334v1_genomic.fna  
+E.coli,857C,annotation,/full/path/to/GCF_000183345.1_ASM18334v1_genomic.gff  
+
+Save the file and remember its path.
+
