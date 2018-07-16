@@ -78,7 +78,7 @@ The search results will be displayed in a separate panel below the search bar:
 ![AHGraR graph panel](https://github.com/OliverS87/AHGraR/blob/master/Figures/Vis%20and%20Legend.png)
 Each oval represents one gene, each rhombus is a protein. The border of both are color-coded, with each color representing one assembly (legend at the bottom of the panel). Edges between the nodes are either: 
 * Representing gene neighborhood (5' and 3' neighbor)
-* Homology between genes or proteins
+* Homology between genes or proteins (a color gradient green->red indicates sequence identity)
 * A coding relation, each protein is coded by a gene
 
 
@@ -88,3 +88,5 @@ Nodes can be moved around freely on the visualization panel. It is also possible
 
 
 Show homologs will add all homologeous genes or proteins for this node to the representation. Show 5'/3' will add the two gene neighbors to the panel (if available). For each coding gene the protein can be shown and vice versa. Deleting a node will only remove it from the current visualization. It will not be removed from the database. In general, changes to the database are not possible via the web interface. After removing a node from the panel, it can be brought back via connected nodes.
+
+Homology edges between genes have a small colored circle in their center. The color of this circle indicates the degree of gene order conservation between the two connected genes. A green circle represents full conservation. The color gradually changes towards yellow and red for homologous genes with less or non-conserved gene orders. This feature can be used to distinguish gene orthologs and paralogs.
