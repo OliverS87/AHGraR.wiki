@@ -38,3 +38,7 @@ Once you are finished editing the config file, locate a copy in each of the thre
 ## Webserver configuration
 http-port. By default, the webservice is hosted on port 80. If you want to change this, replace the 80 in AHGraR_knet_web/start_server.sh. Then, edit AHGraR_knet_web/javascript/ws-connection.js. In line 7, enter the information stored in AHGraR_config.txt as client_ip and client_query_port in this format:
 `ws_conn = new WebSocket("ws://[client_ip]:[client_query_port]/");`
+
+# Start-Up
+Both the admin and the web module require the server module to be up and running. The server is started with this command:
+`python3 AHGraR_Server.py`. The web module has a front- and a back-end. The back-end is started with this command: `python3 AHGraR_WebSocket.py` inside the AHGraR_Gateway folder. To start the front-end, switch into the AHGraR_knet_web folder. On Linux systems, the Bash script start_server.sh can be used to start hosting the web page. The universal command for this is `python3 -m http.server 80`. 
