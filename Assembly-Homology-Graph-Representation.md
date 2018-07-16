@@ -83,4 +83,6 @@ Each oval represents one gene, each rhombus is a protein. The border of both are
 A short tooltip is shown when hovering above a gene or protein node. A group of homolog genes or proteins can be broken down into smaller groups. Vice versa, two groups of homolog proteins can be combined into a super-group. The "sensitivity" of homolog group formation can be switched via the dropdown menu. Depending on the setting, AHGraR tends to create larger or smaller groups of homologs.  
 Nodes can be moved around freely on the visualization panel. It is also possible to hide all nodes and edges belonging to a specific assembly by toggling the legend buttons at the bottom. Each node offers upon right-click a context menu:
 ![Context menu for gene and protein nodes](https://github.com/OliverS87/AHGraR/blob/master/Figures/ctxt_gene_protein.png)
-Show homologs will add all homologeous genes or proteins for this node to the representation. Show 5'/3' will add the two gene neighbors to the panel (if available). For each coding gene the protein can be shown and vice versa.
+
+
+Show homologs will add all homologeous genes or proteins for this node to the representation. Show 5'/3' will add the two gene neighbors to the panel (if available). For each coding gene the protein can be shown and vice versa. Deleting a node will only remove it from the current visualization. It will not be removed from the database. In general, changes to the database are not possible via the web interface. After removing a node from the panel, it can be brought back via connected nodes.
