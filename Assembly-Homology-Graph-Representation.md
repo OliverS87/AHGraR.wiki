@@ -56,3 +56,6 @@ E.coli,857C,annotation,/full/path/to/GCF_000183345.1_ASM18334v1_genomic.gff
 
 Save the file and remember its path.
 
+## Start AHGraR admin
+`python 3 AHGraR_admin.py`.
+
