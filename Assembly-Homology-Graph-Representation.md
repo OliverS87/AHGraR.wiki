@@ -94,3 +94,6 @@ Homology edges between genes have a small colored circle in their center. The co
 
 
  A green circle represents full conservation. The color gradually changes towards yellow and red for homologous genes with less or non-conserved gene orders. This feature can be used to distinguish gene orthologs and paralogs.
+
+# Shutdown
+The admin application can be exited by pressing '0' in the main menu. The server module is shutdown by typing 'exit'. Shutdown may take a moment. The two services running on the web-service need to be stopped manually, i.e. pressing ctrl+c for Linux operating systems.
